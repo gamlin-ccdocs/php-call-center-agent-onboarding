@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/call-center-agent-onboarding",
+    "description": "Call Center Agent Onboarding Checklist [2026]",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "call",
+        "center",
+        "agent",
+        "onboarding"
+    ],
+    "homepage": "https://vicistack.com/blog/call-center-agent-onboarding/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\CallCenterAgentOnboarding\\": "src/"
+        }
+    }
+}
